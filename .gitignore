@@ -1,0 +1,43 @@
+# Virtual Environments
+.venv/
+.venv-1/
+tf_env/
+env/
+venv/
+ENV/
+
+# Python Cache & Jupyter Notebook Checkpoints
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Datasets and raw data directories
+/dataset/
+/dataset_edge/
+/dataset_mask_edge_fix/
+/dataset_roi/
+/dataset_split/
+/data test/
+/mentah/
+/video_split/
+/frames_output/
+
+# Model checkpoints and weight files (Keras / H5)
+*.keras
+*.h5
+# Ignore the weight folder subdirectory
+/model/
+
+# Web App Uploads & Temp Files
+/static/uploads/*
+!/static/uploads/.gitkeep
+
+# Large output files / logs
+*.mp4
+/classification_history.json
+
+# OS files
+.DS_Store
+Thumbs.db
